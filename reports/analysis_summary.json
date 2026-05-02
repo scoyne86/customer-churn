@@ -1,0 +1,83 @@
+{
+  "training_inspection": {
+    "shape": [
+      440833,
+      12
+    ],
+    "columns": [
+      "CustomerID",
+      "Age",
+      "Gender",
+      "Tenure",
+      "Usage Frequency",
+      "Support Calls",
+      "Payment Delay",
+      "Subscription Type",
+      "Contract Length",
+      "Total Spend",
+      "Last Interaction",
+      "Churn"
+    ],
+    "dtypes": {
+      "CustomerID": "float64",
+      "Age": "float64",
+      "Gender": "object",
+      "Tenure": "float64",
+      "Usage Frequency": "float64",
+      "Support Calls": "float64",
+      "Payment Delay": "float64",
+      "Subscription Type": "object",
+      "Contract Length": "object",
+      "Total Spend": "float64",
+      "Last Interaction": "float64",
+      "Churn": "float64"
+    },
+    "missing_values": {
+      "CustomerID": 1,
+      "Age": 1,
+      "Gender": 1,
+      "Tenure": 1,
+      "Usage Frequency": 1,
+      "Support Calls": 1,
+      "Payment Delay": 1,
+      "Subscription Type": 1,
+      "Contract Length": 1,
+      "Total Spend": 1,
+      "Last Interaction": 1,
+      "Churn": 1
+    },
+    "target_distribution": {
+      "1.0": 249999,
+      "0.0": 190833,
+      "NaN": 1
+    }
+  },
+  "imputation_methods": {
+    "numeric_predictors": "median imputation",
+    "categorical_predictors": "most frequent category imputation",
+    "target": "rows with missing Churn were dropped"
+  },
+  "selected_feature_count": 5,
+  "selected_features": [
+    "Total Spend",
+    "Support Calls",
+    "Payment Delay",
+    "Contract Length_Monthly",
+    "Gender_Female"
+  ],
+  "pareto_chart": "C:\\Users\\slcoy\\CascadeProjects\\customer-churn\\reports\\xgboost_feature_pareto.png",
+  "model_competition": "C:\\Users\\slcoy\\CascadeProjects\\customer-churn\\reports\\model_competition.csv",
+  "champion_model": "DecisionTreeClassifier",
+  "best_parameters": {
+    "criterion": "entropy",
+    "max_depth": null,
+    "min_samples_leaf": 1
+  },
+  "optimized_confusion_matrix": {
+    "true_negatives": 2810,
+    "false_positives": 31071,
+    "false_negatives": 210,
+    "true_positives": 30283
+  },
+  "confusion_matrix_chart": "C:\\Users\\slcoy\\CascadeProjects\\customer-churn\\reports\\optimized_model_confusion_matrix.png"
+}

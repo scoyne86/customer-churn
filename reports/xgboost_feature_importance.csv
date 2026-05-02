@@ -1,0 +1,16 @@
+feature,importance,cumulative_importance
+Total Spend,0.22688259,0.22688256
+Support Calls,0.1916,0.41848254
+Payment Delay,0.14666829,0.5651508
+Contract Length_Monthly,0.14259782,0.7077486
+Gender_Female,0.09573442,0.80348295
+Age,0.06779151,0.8712745
+Gender_Male,0.061072443,0.93234694
+Last Interaction,0.024925213,0.9572722
+Tenure,0.017951665,0.97522384
+Subscription Type_Basic,0.012299205,0.987523
+Usage Frequency,0.011342711,0.9988657
+Subscription Type_Premium,0.00063513685,0.9995009
+Contract Length_Quarterly,0.00020777651,0.99970865
+Subscription Type_Standard,0.00014595855,0.9998546
+Contract Length_Annual,0.00014533444,1.0
